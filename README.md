@@ -30,7 +30,7 @@ At work I look after production Kubernetes, service mesh, DNS, databases and obs
 
 ## Teaching and community
 
-- **Computer Structure and Language, Sharif**: Head TA. Also TA for Fundamentals of Programming, Advanced Programming, and Probability and Statistics
+- **Computer Structure and Language, Sharif**: former Head TA. I have also been a TA for Fundamentals of Programming, Advanced Programming, and Probability and Statistics
 - **Iran's National AI Olympiad**: technical architect and infrastructure lead
 - **Winter Seminar Series, Sharif**: Head of Offsite
 - **Student Scientific Chapter, Sharif CE**: Head of Systems. Built and deployed Janus, its single sign-on service. Earlier, Documentation Officer
