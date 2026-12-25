@@ -33,8 +33,8 @@ At work I look after production Kubernetes, service mesh, DNS, databases and obs
 - **Computer Structure and Language, Sharif** (Fall 2025): Head TA. I have also been a TA for Fundamentals of Programming, Advanced Programming, and Probability and Statistics
 - **Iran's National AI Olympiad** (since summer 2026): technical head, for architecture and infrastructure
 - **11th Winter Seminar Series, Sharif** (December 2026): Head of Offsite
-- **Student Scientific Chapter, Sharif CE**: Head of Systems (2026–27), when I built and deployed Janus, its single sign-on service. Documentation Officer (2024–26)
-- **[Byte](https://byte-mag.ir) student magazine** (since 2024): copy editing, page layout and articles, then technical staff
+- **Student Scientific Chapter, Sharif CE**: Technical Officer (2026–27), when I built and deployed Janus, its single sign-on service. Documentation Officer (2024–26)
+- **[Byte](https://byte-mag.ir) student magazine** (since fall 2024): helped rebrand and relaunch it. Copy editing, page layout and articles, then technical staff
 
 ## Activity
 
