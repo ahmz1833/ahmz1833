@@ -5,7 +5,7 @@
 
 # AH MZ
 
-Infrastructure and Production Platform Engineer at **Divar**, and Computer Engineering student at **Sharif University of Technology**. My site and CV are at **[ahmz.ir](https://ahmz.ir)**.
+Infrastructure and Production Platform Engineer at **Divar** since December 2025. B.Sc. student in Computer Engineering at **Sharif University of Technology** since 2023. My site and CV are at **[ahmz.ir](https://ahmz.ir)**.
 
 At work I look after production Kubernetes, service mesh, DNS, databases and observability. Outside it I build open-source infrastructure tools, Persian-first editors, and tools for teaching assembly, such as [Cross-Arch](https://github.com/ahmz1833/Cross-Arch).
 
@@ -30,11 +30,11 @@ At work I look after production Kubernetes, service mesh, DNS, databases and obs
 
 ## Teaching and community
 
-- **Computer Structure and Language, Sharif**: former Head TA. I have also been a TA for Fundamentals of Programming, Advanced Programming, and Probability and Statistics
-- **Iran's National AI Olympiad**: technical architect and infrastructure lead
-- **Winter Seminar Series, Sharif**: Head of Offsite
-- **Student Scientific Chapter, Sharif CE**: Head of Systems. Built and deployed Janus, its single sign-on service. Earlier, Documentation Officer
-- **[Byte](https://byte-mag.ir) student magazine**: contributor
+- **Computer Structure and Language, Sharif** (Fall 2025): Head TA. I have also been a TA for Fundamentals of Programming, Advanced Programming, and Probability and Statistics
+- **Iran's National AI Olympiad** (since summer 2026): technical head, for architecture and infrastructure
+- **11th Winter Seminar Series, Sharif** (December 2026): Head of Offsite
+- **Student Scientific Chapter, Sharif CE**: Head of Systems (2026–27), when I built and deployed Janus, its single sign-on service. Documentation Officer (2024–26)
+- **[Byte](https://byte-mag.ir) student magazine** (since 2024): copy editing, page layout and articles, then technical staff
 
 ## Activity
 
