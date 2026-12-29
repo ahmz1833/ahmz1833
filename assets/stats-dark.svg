@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 250" role="img" aria-labelledby="t">
-<title id="t">1322 contributions, last year; 196 merged public PRs; 85 stars; 46 original public repos</title>
+<title id="t">1323 contributions, last year; 196 merged public PRs; 89 stars; 46 original public repos</title>
 <style>text{font-family:-apple-system,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}</style>
 <rect x=".5" y=".5" width="839" height="249" rx="10" fill="#0d1117" stroke="#30363d"/>
-<text x="36" y="56" font-size="28" font-weight="600" fill="#e6edf3">1,322</text>
+<text x="36" y="56" font-size="28" font-weight="600" fill="#e6edf3">1,323</text>
 <text x="36" y="80" font-size="15" fill="#8b949e">contributions, last year</text>
 <text x="236" y="56" font-size="28" font-weight="600" fill="#e6edf3">196</text>
 <text x="236" y="80" font-size="15" fill="#8b949e">merged public PRs</text>
-<text x="436" y="56" font-size="28" font-weight="600" fill="#e6edf3">85</text>
+<text x="436" y="56" font-size="28" font-weight="600" fill="#e6edf3">89</text>
 <text x="436" y="80" font-size="15" fill="#8b949e">stars</text>
 <text x="636" y="56" font-size="28" font-weight="600" fill="#e6edf3">46</text>
 <text x="636" y="80" font-size="15" fill="#8b949e">original public repos</text>
@@ -62,7 +62,7 @@
 <rect x="746.0" y="140.2" width="10.5" height="23.8" rx="2" fill="#58b6a9"/>
 <rect x="760.5" y="127.3" width="10.5" height="36.7" rx="2" fill="#58b6a9"/>
 <rect x="775.0" y="104.0" width="10.5" height="60.0" rx="2" fill="#58b6a9"/>
-<rect x="789.5" y="157.1" width="10.5" height="6.9" rx="2" fill="#58b6a9"/>
+<rect x="789.5" y="156.8" width="10.5" height="7.2" rx="2" fill="#58b6a9"/>
 <rect x="36.0" y="186" width="457.5" height="8" rx="2" fill="#3178c6"/>
 <circle cx="41" cy="219" r="5" fill="#3178c6"/>
 <text x="52" y="224" font-size="14" fill="#e6edf3">TypeScript <tspan fill="#8b949e">60%</tspan></text>
